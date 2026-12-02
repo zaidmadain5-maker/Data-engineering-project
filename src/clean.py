@@ -7,6 +7,19 @@ with open("data/raw/countries_raw.json", "r", encoding="utf-8") as file:
 
 
 df = pd.DataFrame(countries)
+print("\n raw data profiling ")
+
+print("\nRaw data shape:")
+print(df.shape)
+
+print("\nRaw data types:")
+print(df.dtypes)
+
+print("\nRaw data missing values:")
+print(df.isnull().sum())
+
+print("\nRaw data summary:")
+print(df.describe(include="all"))
 
 df["country_name"] = df["names"].apply(lambda x: x["common"])
 
