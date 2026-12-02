@@ -10021,7 +10021,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 3412000,
+        "population": 3402000,
         "postal_code": {
             "format": "#####",
             "regex": "^(\\d{5})$"
@@ -10038,7 +10038,7 @@
         },
         "uuid": "35876a00-c969-45ee-9d2d-c9499a4a021c",
         "_meta": {
-            "lastUpdatedTimestamp": 1794839668
+            "lastUpdatedTimestamp": 1795573215
         }
     },
     {
@@ -13225,7 +13225,7 @@
         },
         "uuid": "3fc00c92-c9e1-4448-a00f-2f25d8b44016",
         "_meta": {
-            "lastUpdatedTimestamp": 1789241057
+            "lastUpdatedTimestamp": 1795408571
         }
     },
     {
@@ -13577,7 +13577,7 @@
         },
         "uuid": "1816ca57-39b6-48ad-98ec-0986e1b47503",
         "_meta": {
-            "lastUpdatedTimestamp": 1794607457
+            "lastUpdatedTimestamp": 1795361756
         }
     },
     {
@@ -13868,7 +13868,7 @@
         "economy": {
             "gini_coefficient": {}
         },
-        "government_type": "Unitary parliamentary constitutional elective monarchy",
+        "government_type": "Unitary parliamentary constitutional elective monarchy under a hereditary dictatorship",
         "landlocked": false,
         "languages": [
             {
@@ -13934,7 +13934,7 @@
         },
         "uuid": "dcf22c95-63ab-47ed-a52d-460cc41ad0ee",
         "_meta": {
-            "lastUpdatedTimestamp": 1794510705
+            "lastUpdatedTimestamp": 1795214980
         }
     },
     {
@@ -20104,7 +20104,7 @@
         },
         "uuid": "eba2cfe5-de51-4b20-ac4b-6c99ba604469",
         "_meta": {
-            "lastUpdatedTimestamp": 1788557517
+            "lastUpdatedTimestamp": 1795463137
         }
     },
     {
@@ -22690,7 +22690,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 65431,
+        "population": 65395,
         "postal_code": {
             "format": "",
             "regex": ""
@@ -22707,7 +22707,7 @@
         },
         "uuid": "036bb792-4dce-423d-95d5-9f03f8c073f6",
         "_meta": {
-            "lastUpdatedTimestamp": 1792404977
+            "lastUpdatedTimestamp": 1795881182
         }
     },
     {
@@ -23061,7 +23061,7 @@
         },
         "uuid": "c3ec9189-c13a-41cd-9fc8-f0d6dd55a7be",
         "_meta": {
-            "lastUpdatedTimestamp": 1788557517
+            "lastUpdatedTimestamp": 1795648808
         }
     },
     {
@@ -25561,7 +25561,7 @@
                 "2016": 54.6
             }
         },
-        "government_type": "Unitary diarchic absolute monarchy",
+        "government_type": "Unitary diarchic elective absolute monarchy",
         "landlocked": true,
         "languages": [
             {
@@ -25636,7 +25636,7 @@
         },
         "uuid": "109a7bd3-0097-4fcb-b71e-07caa10f3d29",
         "_meta": {
-            "lastUpdatedTimestamp": 1794530853
+            "lastUpdatedTimestamp": 1796003566
         }
     },
     {
@@ -27445,7 +27445,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 5662086,
+        "population": 5664010,
         "postal_code": {
             "format": "#####",
             "regex": "^(?:FI)*(\\d{5})$"
@@ -27462,7 +27462,7 @@
         },
         "uuid": "233364c0-ed9e-4a37-bccd-87b9f8c3e9db",
         "_meta": {
-            "lastUpdatedTimestamp": 1794510649
+            "lastUpdatedTimestamp": 1795540631
         }
     },
     {
@@ -28880,7 +28880,7 @@
         },
         "uuid": "5c4d4d1f-b8de-4880-bea4-a4f6672110b5",
         "_meta": {
-            "lastUpdatedTimestamp": 1788724019
+            "lastUpdatedTimestamp": 1795744302
         }
     },
     {
@@ -30952,7 +30952,7 @@
         "economy": {
             "gini_coefficient": {}
         },
-        "government_type": "Self-governing dependent territory",
+        "government_type": "Parliamentary dependency under a constitutional monarchy",
         "landlocked": false,
         "languages": [
             {
@@ -31018,7 +31018,7 @@
         },
         "uuid": "b0596a0c-0c70-47f3-ab50-c42ae3e12863",
         "_meta": {
-            "lastUpdatedTimestamp": 1791073765
+            "lastUpdatedTimestamp": 1795447900
         }
     },
     {
@@ -32077,7 +32077,7 @@
         },
         "uuid": "137fe902-2815-40b0-bfa8-dff7acce71d1",
         "_meta": {
-            "lastUpdatedTimestamp": 1792354394
+            "lastUpdatedTimestamp": 1795881162
         }
     },
     {
@@ -33888,7 +33888,7 @@
         },
         "uuid": "c08655db-bb7f-49ba-a6a3-9c287f302652",
         "_meta": {
-            "lastUpdatedTimestamp": 1788557518
+            "lastUpdatedTimestamp": 1796160067
         }
     },
     {
@@ -36727,7 +36727,7 @@
         },
         "uuid": "3b4992d2-d1ae-41dc-ad8d-ff5e025ceccc",
         "_meta": {
-            "lastUpdatedTimestamp": 1794614105
+            "lastUpdatedTimestamp": 1795979647
         }
     },
     {
@@ -39281,7 +39281,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 10296300,
+        "population": 10310300,
         "postal_code": {
             "format": "#####",
             "regex": "^(\\d{5})$"
@@ -39298,7 +39298,7 @@
         },
         "uuid": "dc9e66d8-8d11-43cd-9ef4-6ec48c5bed8e",
         "_meta": {
-            "lastUpdatedTimestamp": 1794513088
+            "lastUpdatedTimestamp": 1795897609
         }
     },
     {
@@ -39645,7 +39645,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 58949500,
+        "population": 58946570,
         "postal_code": {
             "format": "#####",
             "regex": "^(\\d{5})$"
@@ -39662,7 +39662,7 @@
         },
         "uuid": "3792a327-56bf-45e1-82b5-23fdc6893b21",
         "_meta": {
-            "lastUpdatedTimestamp": 1794529576
+            "lastUpdatedTimestamp": 1795886810
         }
     },
     {
@@ -40719,7 +40719,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 122690000,
+        "population": 122430000,
         "postal_code": {
             "format": "###-####",
             "regex": "^(\\d{7})$"
@@ -40737,7 +40737,7 @@
         },
         "uuid": "5036bf90-2c9a-4ee0-9697-ec05fbee2850",
         "_meta": {
-            "lastUpdatedTimestamp": 1794544491
+            "lastUpdatedTimestamp": 1795198343
         }
     },
     {
@@ -43295,7 +43295,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 4881254,
+        "population": 4691416,
         "postal_code": {
             "format": "#####",
             "regex": "^(\\d{5})$"
@@ -43312,7 +43312,7 @@
         },
         "uuid": "5c7e0840-3aac-499e-bf24-fb241f5bddaa",
         "_meta": {
-            "lastUpdatedTimestamp": 1794518829
+            "lastUpdatedTimestamp": 1795908674
         }
     },
     {
@@ -44045,7 +44045,7 @@
         },
         "uuid": "862aada4-c139-4327-9719-26b89ac9c1b9",
         "_meta": {
-            "lastUpdatedTimestamp": 1792537093
+            "lastUpdatedTimestamp": 1795573771
         }
     },
     {
@@ -44746,7 +44746,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 5895466,
+        "population": 5897467,
         "postal_code": {
             "format": "#### ####|####",
             "regex": "^(\\d{4}(\\d{4})?)$"
@@ -44763,7 +44763,7 @@
         },
         "uuid": "7e874ef4-ce18-4ed3-a4b7-81a75ecfbbfa",
         "_meta": {
-            "lastUpdatedTimestamp": 1788557519
+            "lastUpdatedTimestamp": 1795920952
         }
     },
     {
@@ -47262,7 +47262,7 @@
             "alpha_2": "CN",
             "alpha_3": "CHN"
         },
-        "population": 686500,
+        "population": 688000,
         "postal_code": {
             "format": "",
             "regex": ""
@@ -47279,7 +47279,7 @@
         },
         "uuid": "171e1068-90fc-4348-84de-b7aabdeec32e",
         "_meta": {
-            "lastUpdatedTimestamp": 1794556089
+            "lastUpdatedTimestamp": 1795881172
         }
     },
     {
@@ -53021,7 +53021,7 @@
         },
         "uuid": "bc5289ca-6e29-443b-8c80-2681e982e32a",
         "_meta": {
-            "lastUpdatedTimestamp": 1792405081
+            "lastUpdatedTimestamp": 1795116019
         }
     },
     {
@@ -54816,7 +54816,7 @@
         },
         "uuid": "c0053435-cce9-45fe-ad3a-a3ce50c9ef2a",
         "_meta": {
-            "lastUpdatedTimestamp": 1794522081
+            "lastUpdatedTimestamp": 1796010689
         }
     },
     {
@@ -57086,7 +57086,7 @@
         },
         "uuid": "a47b7a04-29d7-406f-a87d-5e40891b54c6",
         "_meta": {
-            "lastUpdatedTimestamp": 1788557519
+            "lastUpdatedTimestamp": 1796057840
         }
     },
     {
@@ -59227,7 +59227,7 @@
         },
         "uuid": "731432fd-979c-487a-8368-fdcad2e48b89",
         "_meta": {
-            "lastUpdatedTimestamp": 1794805762
+            "lastUpdatedTimestamp": 1795455794
         }
     },
     {
@@ -60612,7 +60612,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 5636904,
+        "population": 5646598,
         "postal_code": {
             "format": "####",
             "regex": "^(\\d{4})$"
@@ -60629,7 +60629,7 @@
         },
         "uuid": "a9d7bb5a-306e-4a53-bf3d-39e569874fb5",
         "_meta": {
-            "lastUpdatedTimestamp": 1788557520
+            "lastUpdatedTimestamp": 1795198343
         }
     },
     {
@@ -64635,7 +64635,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 37221000,
+        "population": 37212000,
         "postal_code": {
             "format": "##-###",
             "regex": "^(\\d{5})$"
@@ -64652,7 +64652,7 @@
         },
         "uuid": "3276b9e1-63d1-4d52-a31f-d9d0688e1979",
         "_meta": {
-            "lastUpdatedTimestamp": 1794510671
+            "lastUpdatedTimestamp": 1795882473
         }
     },
     {
@@ -67899,7 +67899,7 @@
         },
         "uuid": "39de9309-7e1c-4c41-92d5-a6752e4408ec",
         "_meta": {
-            "lastUpdatedTimestamp": 1788724019
+            "lastUpdatedTimestamp": 1796142658
         }
     },
     {
@@ -70362,7 +70362,7 @@
         },
         "uuid": "5a4364ef-1df3-4ecf-b067-e2c66ececa87",
         "_meta": {
-            "lastUpdatedTimestamp": 1794513018
+            "lastUpdatedTimestamp": 1795530623
         }
     },
     {
@@ -71444,7 +71444,7 @@
         },
         "uuid": "5feb04c6-3377-4e29-a16a-afe4deec0be7",
         "_meta": {
-            "lastUpdatedTimestamp": 1792405184
+            "lastUpdatedTimestamp": 1795447926
         }
     },
     {
@@ -74365,7 +74365,7 @@
         },
         "uuid": "c7bdf960-31e5-4fac-902f-27f7fe172ad1",
         "_meta": {
-            "lastUpdatedTimestamp": 1794843966
+            "lastUpdatedTimestamp": 1794862936
         }
     },
     {
@@ -76905,7 +76905,7 @@
         },
         "uuid": "cb089fe4-e471-4136-ae28-6db2b9059f48",
         "_meta": {
-            "lastUpdatedTimestamp": 1794512209
+            "lastUpdatedTimestamp": 1796057862
         }
     },
     {
@@ -78705,7 +78705,7 @@
         },
         "uuid": "a8df2232-b443-4501-8be7-34777297bfe7",
         "_meta": {
-            "lastUpdatedTimestamp": 1794582571
+            "lastUpdatedTimestamp": 1796152417
         }
     },
     {
@@ -85603,7 +85603,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 28700000,
+        "population": 28500000,
         "postal_code": {
             "format": "#####",
             "regex": "^(\\d{5})$"
@@ -85621,7 +85621,7 @@
         },
         "uuid": "fe02897d-c7ba-49ad-8a74-c7a1ba030d5f",
         "_meta": {
-            "lastUpdatedTimestamp": 1788557521
+            "lastUpdatedTimestamp": 1796012052
         }
     },
     {
@@ -88474,7 +88474,7 @@
             "alpha_2": "",
             "alpha_3": ""
         },
-        "population": 321409,
+        "population": 343320,
         "postal_code": {
             "format": "",
             "regex": ""
@@ -88491,7 +88491,7 @@
         },
         "uuid": "53a65ecd-17d4-49ad-b381-4910e1b19f2b",
         "_meta": {
-            "lastUpdatedTimestamp": 1788557522
+            "lastUpdatedTimestamp": 1795899955
         }
     },
     {

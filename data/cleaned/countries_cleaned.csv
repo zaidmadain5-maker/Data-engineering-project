@@ -26,7 +26,7 @@ Benin,BEN,Porto-Novo,Africa,Western Africa,112622.0,13551992,French,West African
 Bermuda,BMU,Hamilton,Americas,North America,54.0,64055,English,Bermudian dollar,,Parliamentary dependency under a constitutional monarchy,False
 Bhutan,BTN,Thimphu,Asia,Southern Asia,38394.0,790718,Dzongkha,"Bhutanese ngultrum, Indian rupee","CHN, IND",Unitary parliamentary semi-constitutional monarchy,True
 Bolivia,BOL,Sucre,Americas,South America,1098581.0,11365333,"Aymara, Guarani, Quechua, Spanish",Bolivian boliviano,"ARG, BRA, CHL, PRY, PER",Unitary presidential republic,True
-Bosnia and Herzegovina,BIH,Sarajevo,Europe,Southeast Europe,51209.0,3412000,"Bosnian, Croatian, Serbian",Bosnia and Herzegovina convertible mark,"HRV, MNE, SRB",Federal parliamentary directorial republic,False
+Bosnia and Herzegovina,BIH,Sarajevo,Europe,Southeast Europe,51209.0,3402000,"Bosnian, Croatian, Serbian",Bosnia and Herzegovina convertible mark,"HRV, MNE, SRB",Federal parliamentary directorial republic,False
 Botswana,BWA,Gaborone,Africa,Southern Africa,582000.0,2515633,"English, Tswana",Botswana pula,"NAM, ZAF, ZMB, ZWE",Unitary parliamentary republic with an executive presidency,True
 Bouvet Island,BVT,,Antarctic,,49.0,0,Norwegian,,,Dependency under a constitutional monarchy,False
 Brazil,BRA,Brasília,Americas,South America,8515767.0,214211951,Portuguese,Brazilian real,"ARG, BOL, COL, GUF, GUY, PRY, PER, SUR, URY, VEN",Federal presidential republic,False
@@ -37,7 +37,7 @@ Bulgaria,BGR,Sofia,Europe,Southeast Europe,110879.0,6423207,Bulgarian,Euro,"GRC,
 Burkina Faso,BFA,Ouagadougou,Africa,Western Africa,272967.0,22489126,French,West African CFA franc,"BEN, CIV, GHA, MLI, NER, TGO",Unitary semi-presidential republic under a military junta,True
 Burundi,BDI,Gitega,Africa,Eastern Africa,27834.0,12332788,"French, Rundi",Burundian franc,"COD, RWA, TZA",Unitary dominant-party presidential republic under an authoritarian dictatorship,True
 Cabo Verde,CPV,Praia,Africa,Western Africa,4033.0,491233,Portuguese,Cape Verdean escudo,,Unitary semi-presidential republic,False
-Cambodia,KHM,Phnom Penh,Asia,South-Eastern Asia,181035.0,17816143,Khmer,"Cambodian riel, United States dollar","LAO, THA, VNM",Unitary parliamentary constitutional elective monarchy,False
+Cambodia,KHM,Phnom Penh,Asia,South-Eastern Asia,181035.0,17816143,Khmer,"Cambodian riel, United States dollar","LAO, THA, VNM",Unitary parliamentary constitutional elective monarchy under a hereditary dictatorship,False
 Cameroon,CMR,Yaoundé,Africa,Middle Africa,475442.0,29442327,"English, French",Central African CFA franc,"CAF, TCD, COG, GNQ, GAB, NGA",Unitary presidential republic under an authoritarian dictatorship,False
 Canada,CAN,Ottawa,Americas,North America,9984670.0,41798407,"English, French",Canadian dollar,USA,Federal parliamentary constitutional monarchy,False
 Caribbean Netherlands,BES,Kralendijk,Americas,Caribbean,328.0,31980,"English, Dutch, Papiamento",United States dollar,,,False
@@ -49,7 +49,7 @@ China,CHN,Beijing,Asia,Eastern Asia,9706961.0,1404890000,Chinese,Chinese yuan,"A
 Christmas Island,CXR,Flying Fish Cove,Oceania,Australia and New Zealand,135.0,1692,English,Australian dollar,,Directly administered dependency,False
 Cocos (Keeling) Islands,CCK,West Island,Oceania,Australia and New Zealand,14.0,593,English,Australian dollar,,Directly administered dependency,False
 Colombia,COL,Bogotá,Americas,South America,1141748.0,53399171,Spanish,Colombian peso,"BRA, ECU, PAN, PER, VEN",Unitary presidential republic,False
-Comoros,COM,Moroni,Africa,Eastern Africa,1862.0,944388,"Arabic, French, Ngazidja Comorian",Comorian franc,,Federal presidential republic,False
+Comoros,COM,Moroni,Africa,Eastern Africa,1862.0,944388,"Arabic, French, Ngazidja Comorian",Comorian franc,,Unitary presidential republic,False
 Congo,COG,Brazzaville,Africa,Middle Africa,342000.0,6332961,"French, Kongo, Lingala",Central African CFA franc,"AGO, CMR, CAF, COD, GAB",Unitary semi-presidential republic under an authoritarian dictatorship,False
 Cook Islands,COK,Avarua,Oceania,Polynesia,236.0,15040,"English, Cook Islands Maori","Cook Islands dollar, New Zealand dollar",,Constitutional monarchy,False
 Costa Rica,CRI,San José,Americas,Central America,51100.0,5160700,Spanish,Costa Rican colón,"NIC, PAN",Unitary presidential republic,False
@@ -61,7 +61,7 @@ Czechia,CZE,Prague,Europe,Central Europe,78865.0,10903655,"Czech, Slovak",Czech 
 DRC,COD,Kinshasa,Africa,Middle Africa,2344858.0,116452000,"French, Kongo, Lingala, Luba-Lulua, Swahili",Congolese franc,"AGO, BDI, CAF, COG, RWA, SSD, TZA, UGA, ZMB",Unitary semi-presidential republic,False
 Denmark,DNK,Copenhagen,Europe,Northern Europe,43094.0,6044001,Danish,Danish krone,DEU,Unitary parliamentary constitutional monarchy,False
 Djibouti,DJI,Djibouti,Africa,Eastern Africa,23200.0,1066809,"Arabic, French",Djiboutian franc,"ERI, ETH, SOM",Unitary presidential republic under a hereditary dictatorship,False
-Dominica,DMA,Roseau,Americas,Caribbean,751.0,65431,English,Eastern Caribbean dollar,,Unitary parliamentary republic,False
+Dominica,DMA,Roseau,Americas,Caribbean,751.0,65395,English,Eastern Caribbean dollar,,Unitary parliamentary republic,False
 Dominican Republic,DOM,Santo Domingo,Americas,Caribbean,48671.0,11532151,Spanish,Dominican peso,HTI,Unitary presidential republic,False
 Ecuador,ECU,Quito,Americas,South America,276841.0,18135478,Spanish,United States dollar,"COL, PER",Unitary presidential republic,False
 Egypt,EGY,Cairo,Africa,Northern Africa,1002450.0,108613296,Arabic,Egyptian pound,"ISR, LBY, PSE, SDN",Unitary semi-presidential republic under an authoritarian government,False
@@ -69,12 +69,12 @@ El Salvador,SLV,San Salvador,Americas,Central America,21041.0,6029976,Spanish,Un
 Equatorial Guinea,GNQ,Malabo,Africa,Middle Africa,28051.0,1795834,"French, Portuguese, Spanish",Central African CFA franc,"CMR, GAB",Unitary presidential republic under a hereditary dictatorship,False
 Eritrea,ERI,Asmara,Africa,Eastern Africa,117600.0,3682669,"Arabic, English, Tigrinya",Eritrean nakfa,"DJI, ETH, SDN",Unitary one-party presidential republic under a totalitarian dictatorship,False
 Estonia,EST,Tallinn,Europe,Northern Europe,45227.0,1360745,Estonian,Euro,"LVA, RUS",Unitary parliamentary republic,False
-Eswatini,SWZ,Mbabane,Africa,Southern Africa,17364.0,1235549,"English, Swazi","Swazi lilangeni, South African rand","MOZ, ZAF",Unitary diarchic absolute monarchy,True
+Eswatini,SWZ,Mbabane,Africa,Southern Africa,17364.0,1235549,"English, Swazi","Swazi lilangeni, South African rand","MOZ, ZAF",Unitary diarchic elective absolute monarchy,True
 Ethiopia,ETH,Addis Ababa,Africa,Eastern Africa,1104300.0,111652998,Amharic,Ethiopian birr,"DJI, ERI, KEN, SOM, SSD, SDN",Federal parliamentary republic under an authoritarian government,True
 Falkland Islands,FLK,Stanley,Americas,South America,12173.0,3662,English,Falkland Islands pound,,Dependency under a constitutional monarchy,False
 Faroe Islands,FRO,Tórshavn,Europe,Northern Europe,1393.0,55466,"Danish, Faroese","Danish krone, Faroese króna",,Devolved governments within a parliamentary constitutional monarchy,False
 Fiji,FJI,Suva,Oceania,Melanesia,18272.0,902623,"English, Fijian, Fiji Hindi",Fijian dollar,,Unitary parliamentary republic,False
-Finland,FIN,Helsinki,Europe,Northern Europe,338424.0,5662086,"Finnish, Swedish",Euro,"NOR, SWE, RUS",Unitary parliamentary republic,False
+Finland,FIN,Helsinki,Europe,Northern Europe,338424.0,5664010,"Finnish, Swedish",Euro,"NOR, SWE, RUS",Unitary parliamentary republic,False
 France,FRA,Paris,Europe,Western Europe,551695.0,69081996,French,Euro,"AND, BEL, DEU, ITA, LUX, MCO, ESP, CHE",Unitary semi-presidential republic,False
 French Guiana,GUF,Cayenne,Americas,South America,83534.0,254541,French,Euro,"BRA, SUR",,False
 French Polynesia,PYF,Papeetē,Oceania,Polynesia,4167.0,278786,French,CFP franc,,Devolved parliamentary dependency,False
@@ -84,7 +84,7 @@ Gambia,GMB,Banjul,Africa,Western Africa,10689.0,2422712,English,Gambian dalasi,S
 Georgia,GEO,Tbilisi,Asia,Western Asia,69700.0,3657000,Georgian,Georgian lari,"ARM, AZE, RUS, TUR",Unitary parliamentary republic,False
 Germany,DEU,Berlin,Europe,Western Europe,357114.0,83298787,German,Euro,"AUT, BEL, CZE, DNK, FRA, LUX, NLD, POL, CHE",Federal parliamentary republic,False
 Ghana,GHA,Accra,Africa,Western Africa,238533.0,34378768,English,Ghanaian cedi,"BFA, CIV, TGO",Unitary presidential republic,False
-Gibraltar,GIB,Gibraltar,Europe,Southern Europe,6.0,38196,English,Gibraltar pound,ESP,Self-governing dependent territory,False
+Gibraltar,GIB,Gibraltar,Europe,Southern Europe,6.0,38196,English,Gibraltar pound,ESP,Parliamentary dependency under a constitutional monarchy,False
 Greece,GRC,Athens,Europe,Southern Europe,131990.0,10372335,Greek,Euro,"ALB, BGR, TUR, MKD",Unitary parliamentary republic,False
 Greenland,GRL,Nuuk,Americas,North America,2166086.0,56945,Greenlandic,Danish krone,,Devolved parliamentary government within a unitary constitutional monarchy,False
 Grenada,GRD,St. George's,Americas,Caribbean,344.0,109021,English,Eastern Caribbean dollar,,Unitary constitutional monarchy,False
@@ -107,29 +107,29 @@ Iran,IRN,Tehran,Asia,Southern Asia,1648195.0,87134000,Persian,Iranian rial,"AFG,
 Iraq,IRQ,Baghdad,Asia,Western Asia,438317.0,46118793,"Arabic, Aramaic, Central Kurdish",Iraqi dinar,"IRN, JOR, KWT, SAU, SYR, TUR",Federal parliamentary republic under confessionalism,False
 Ireland,IRL,Dublin,Europe,Northern Europe,70273.0,5525600,"English, Irish",Euro,GBR,,False
 Isle of Man,IMN,Douglas,Europe,Northern Europe,572.0,84975,"English, Manx","British pound, Manx pound",,Parliamentary constitutional monarchy,False
-Israel,ISR,Jerusalem,Asia,Western Asia,20770.0,10296300,"Arabic, Hebrew",Israeli new shekel,"EGY, JOR, LBN, PSE, SYR",Unitary parliamentary republic,False
-Italy,ITA,Rome,Europe,Southern Europe,301336.0,58949500,"Italian, Catalan",Euro,"AUT, FRA, SMR, SVN, CHE, VAT",Unitary parliamentary republic,False
+Israel,ISR,Jerusalem,Asia,Western Asia,20770.0,10310300,"Arabic, Hebrew",Israeli new shekel,"EGY, JOR, LBN, PSE, SYR",Unitary parliamentary republic,False
+Italy,ITA,Rome,Europe,Southern Europe,301336.0,58946570,"Italian, Catalan",Euro,"AUT, FRA, SMR, SVN, CHE, VAT",Unitary parliamentary republic,False
 Ivory Coast,CIV,Yamoussoukro,Africa,Western Africa,322463.0,33293101,French,West African CFA franc,"BFA, GHA, GIN, LBR, MLI",Unitary presidential republic,False
 Jamaica,JAM,Kingston,Americas,Caribbean,10991.0,2774538,"English, Jamaican Patois",Jamaican dollar,,Unitary parliamentary constitutional monarchy,False
-Japan,JPN,Tokyo,Asia,Eastern Asia,377930.0,122690000,Japanese,Japanese yen,,Unitary parliamentary constitutional monarchy,False
+Japan,JPN,Tokyo,Asia,Eastern Asia,377930.0,122430000,Japanese,Japanese yen,,Unitary parliamentary constitutional monarchy,False
 Jersey,JEY,Saint Helier,Europe,Northern Europe,116.0,104540,"English, French, Norman","British pound, Jersey pound",,Parliamentary constitutional monarchy,False
 Jordan,JOR,Amman,Asia,Western Asia,89342.0,11937000,Arabic,Jordanian dinar,"IRQ, ISR, PSE, SAU, SYR",Unitary parliamentary semi-constitutional monarchy,False
 Kazakhstan,KAZ,Astana,Asia,Central Asia,2724900.0,20633529,"Kazakh, Russian",Kazakhstani tenge,"CHN, KGZ, RUS, TKM, UZB",Unitary presidential republic under an authoritarian government,True
 Kenya,KEN,Nairobi,Africa,Eastern Africa,580367.0,54227015,"English, Swahili",Kenyan shilling,"ETH, SOM, SSD, TZA, UGA",Unitary presidential republic,False
 Kiribati,KIR,South Tarawa,Oceania,Micronesia,811.0,120740,"English, Gilbertese","Australian dollar, Kiribati dollar",,Unitary parliamentary republic with an executive president,False
 Kosovo,UNK,Pristina,Europe,Southeast Europe,10908.0,1582322,"Albanian, Serbian",Euro,"ALB, MKD, MNE, SRB",Unitary parliamentary republic,True
-Kuwait,KWT,Kuwait City,Asia,Western Asia,17818.0,4881254,Arabic,Kuwaiti dinar,"IRQ, SAU",Unitary semi-constitutional monarchy,False
+Kuwait,KWT,Kuwait City,Asia,Western Asia,17818.0,4691416,Arabic,Kuwaiti dinar,"IRQ, SAU",Unitary semi-constitutional monarchy,False
 Kyrgyzstan,KGZ,Bishkek,Asia,Central Asia,199951.0,7404300,"Kyrgyz, Russian",Kyrgyzstani som,"CHN, KAZ, TJK, UZB",Unitary presidential republic,True
 Laos,LAO,Vientiane,Asia,South-Eastern Asia,236800.0,7745000,Lao,Lao kip,"MMR, KHM, CHN, THA, VNM",Communist state,True
 Latvia,LVA,Riga,Europe,Northern Europe,64559.0,1828600,Latvian,Euro,"BLR, EST, LTU, RUS",Unitary parliamentary republic,False
-Lebanon,LBN,Beirut,Asia,Western Asia,10452.0,5895466,"Arabic, French",Lebanese pound,"ISR, SYR",Unitary parliamentary republic under confessionalism,False
+Lebanon,LBN,Beirut,Asia,Western Asia,10452.0,5897467,"Arabic, French",Lebanese pound,"ISR, SYR",Unitary parliamentary republic under confessionalism,False
 Lesotho,LSO,Maseru,Africa,Southern Africa,30355.0,2116427,"English, Sotho","Lesotho loti, South African rand",ZAF,Unitary parliamentary constitutional monarchy,True
 Liberia,LBR,Monrovia,Africa,Western Africa,111369.0,5248621,English,Liberian dollar,"GIN, CIV, SLE",Unitary presidential republic,False
 Libya,LBY,Tripoli,Africa,Northern Africa,1759540.0,7539852,Arabic,Libyan dinar,"DZA, TCD, EGY, NER, SDN, TUN",Unitary republic under a provisional government (GNU),False
 Liechtenstein,LIE,Vaduz,Europe,Western Europe,160.0,41228,German,Swiss franc,"AUT, CHE",Constitutional monarchy,True
 Lithuania,LTU,Vilnius,Europe,Northern Europe,65300.0,2890874,Lithuanian,Euro,"BLR, LVA, POL, RUS",Unitary semi-presidential republic,False
 Luxembourg,LUX,Luxembourg,Europe,Western Europe,2586.0,690959,"German, French, Luxembourgish",Euro,"BEL, FRA, DEU",Unitary parliamentary constitutional monarchy,True
-Macau,MAC,,Asia,Eastern Asia,30.0,686500,"Portuguese, Chinese",Macanese pataca,CHN,Devolved executive-led government within a unitary state,False
+Macau,MAC,,Asia,Eastern Asia,30.0,688000,"Portuguese, Chinese",Macanese pataca,CHN,Devolved executive-led government within a unitary state,False
 Madagascar,MDG,Antananarivo,Africa,Eastern Africa,587041.0,32658977,"French, Malagasy",Malagasy ariary,,Unitary semi-presidential republic under a military junta,False
 Malawi,MWI,Lilongwe,Africa,Eastern Africa,118484.0,21201635,"English, Chichewa",Malawian kwacha,"MOZ, TZA, ZMB",Unitary presidential republic,True
 Malaysia,MYS,Kuala Lumpur,Asia,South-Eastern Asia,330803.0,34389400,"English, Malay",Malaysian ringgit,"BRN, IDN, THA",Federal parliamentary constitutional elective monarchy,False
@@ -166,7 +166,7 @@ North Korea,PRK,Pyongyang,Asia,Eastern Asia,120538.0,25950000,Korean,North Korea
 North Macedonia,MKD,Skopje,Europe,Southeast Europe,25713.0,1836713,Macedonian,Macedonian denar,"ALB, BGR, GRC, UNK, SRB",Unitary parliamentary republic,True
 Northern Cyprus,,North Nicosia,Europe,Southern Europe,3355.0,382836,Turkish,Turkish lira,CYP,Unitary semi-presidential republic,False
 Northern Mariana Islands,MNP,Saipan,Oceania,Micronesia,464.0,46078,"Carolinian, Chamorro, English",United States dollar,,Devolved presidential constitutional dependency,False
-Norway,NOR,Oslo,Europe,Northern Europe,323802.0,5636904,"Norwegian Nynorsk, Norwegian Bokmål, Northern Sami, Lule Sami, Southern Sami",Norwegian krone,"FIN, SWE, RUS",Unitary parliamentary constitutional monarchy,False
+Norway,NOR,Oslo,Europe,Northern Europe,323802.0,5646598,"Norwegian Nynorsk, Norwegian Bokmål, Northern Sami, Lule Sami, Southern Sami",Norwegian krone,"FIN, SWE, RUS",Unitary parliamentary constitutional monarchy,False
 Oman,OMN,Muscat,Asia,Western Asia,309500.0,5454352,Arabic,Omani rial,"SAU, ARE, YEM",Unitary Islamic absolute monarchy,False
 Pakistan,PAK,Islamabad,Asia,Southern Asia,881912.0,241499431,"English, Urdu",Pakistani rupee,"AFG, CHN, IND, IRN",Federal parliamentary Islamic republic,False
 Palau,PLW,Ngerulmud,Oceania,Micronesia,459.0,16733,"English, Palauan",United States dollar,,Unitary presidential republic under a non-partisan democracy,False
@@ -177,7 +177,7 @@ Paraguay,PRY,Asunción,Americas,South America,406752.0,6109644,"Guarani, Spanish
 Peru,PER,Lima,Americas,South America,1285216.0,34157732,"Aymara, Quechua, Spanish",Peruvian sol,"BOL, BRA, CHL, COL, ECU",Unitary semi-presidential republic,False
 Philippines,PHL,Manila,Asia,South-Eastern Asia,342353.0,114849400,"English, Filipino",Philippine peso,,Unitary presidential republic,False
 Pitcairn Islands,PCN,Adamstown,Oceania,Polynesia,47.0,35,English,New Zealand dollar,,Semi-autonomous dependency under a constitutional monarchy,False
-Poland,POL,Warsaw,Europe,Central Europe,312679.0,37221000,Polish,Polish złoty,"BLR, CZE, DEU, LTU, RUS, SVK, UKR",Unitary parliamentary republic,False
+Poland,POL,Warsaw,Europe,Central Europe,312679.0,37212000,Polish,Polish złoty,"BLR, CZE, DEU, LTU, RUS, SVK, UKR",Unitary parliamentary republic,False
 Portugal,PRT,Lisbon,Europe,Southern Europe,92090.0,11424031,Portuguese,Euro,ESP,Unitary semi-presidential republic,False
 Puerto Rico,PRI,San Juan,Americas,Caribbean,8870.0,3184195,"English, Spanish",United States dollar,,Devolved presidential constitutional dependency,False
 Qatar,QAT,Doha,Asia,Western Asia,11586.0,3370611,Arabic,Qatari riyal,SAU,Constitutional monarchy under an authoritarian government,False
@@ -235,7 +235,7 @@ Turkmenistan,TKM,Ashgabat,Asia,Central Asia,488100.0,7057841,"Russian, Turkmen",
 Turks and Caicos Islands,TCA,Cockburn Town,Americas,Caribbean,948.0,52299,English,United States dollar,,Dependency under constitutional monarchy,False
 Tuvalu,TUV,Funafuti,Oceania,Polynesia,26.0,10643,"English, Tuvaluan","Australian dollar, Tuvaluan dollar",,Constitutional monarchy,False
 Uganda,UGA,Kampala,Africa,Eastern Africa,241550.0,45905417,"English, Swahili",Ugandan shilling,"COD, KEN, RWA, SSD, TZA",Unitary presidential republic under an authoritarian dictatorship,True
-Ukraine,UKR,Kyiv,Europe,Eastern Europe,603500.0,28700000,Ukrainian,Ukrainian hryvnia,"BLR, HUN, MDA, POL, ROU, RUS, SVK",Unitary semi-presidential republic,False
+Ukraine,UKR,Kyiv,Europe,Eastern Europe,603500.0,28500000,Ukrainian,Ukrainian hryvnia,"BLR, HUN, MDA, POL, ROU, RUS, SVK",Unitary semi-presidential republic,False
 United Arab Emirates,ARE,Abu Dhabi,Asia,Western Asia,83600.0,11027129,Arabic,United Arab Emirates dirham,"OMN, SAU",Federal semi-presidential elective semi-constitutional monarchy,False
 United Kingdom,GBR,London,Europe,Northern Europe,242900.0,66912637,English,British pound,IRL,Unitary parliamentary constitutional monarchy,False
 United States,USA,"Washington, D.C.",Americas,North America,9372610.0,341784857,English,United States dollar,"CAN, MEX",Federal presidential republic,False
@@ -243,7 +243,7 @@ United States Minor Outlying Islands,UMI,,Americas,North America,34.2,300,Englis
 United States Virgin Islands,VIR,Charlotte Amalie,Americas,Caribbean,347.0,87146,English,United States dollar,,Devolved presidential constitutional dependency,False
 Uruguay,URY,Montevideo,Americas,South America,181034.0,3480601,Spanish,Uruguayan peso,"ARG, BRA",Unitary presidential republic,False
 Uzbekistan,UZB,Tashkent,Asia,Central Asia,447400.0,39047321,"Russian, Uzbek",Uzbekistani soʻm,"AFG, KAZ, KGZ, TJK, TKM",Unitary semi-presidential republic,True
-Vanuatu,VUT,Port Vila,Oceania,Melanesia,12189.0,321409,"Bislama, English, French",Vanuatu vatu,,Unitary parliamentary republic,False
+Vanuatu,VUT,Port Vila,Oceania,Melanesia,12189.0,343320,"Bislama, English, French",Vanuatu vatu,,Unitary parliamentary republic,False
 Vatican City,VAT,Vatican City,Europe,Southern Europe,0.44,882,"Italian, Latin",Euro,ITA,Unitary theocratic elective absolute monarchy,True
 Venezuela,VEN,Caracas,Americas,South America,916445.0,28633711,Spanish,Venezuelan bolívar soberano,"BRA, COL, GUY",Federal presidential republic under an authoritarian dictatorship,False
 Vietnam,VNM,Hanoi,Asia,South-Eastern Asia,331212.0,102300000,Vietnamese,Vietnamese đồng,"KHM, CHN, LAO",Unitary communist state,False
