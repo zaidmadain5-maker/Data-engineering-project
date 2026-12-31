@@ -1,0 +1,30 @@
+{
+  "target": "Population (modeled as log1p(population))",
+  "task": "Regression",
+  "train_rows": 201,
+  "test_rows": 51,
+  "features": [
+    "log_area",
+    "num_official_languages",
+    "num_bordering_countries",
+    "num_currencies",
+    "has_capital",
+    "area_per_border",
+    "region",
+    "subregion",
+    "landlocked"
+  ],
+  "baseline_dummy_median": {
+    "mae_log_population": 2.6961488527531183,
+    "rmse_log_population": 3.5418920404650995,
+    "r2_log_population": -0.1737951065018588,
+    "mae_population_approx": 47583693.17647055
+  },
+  "random_forest": {
+    "mae_log_population": 1.2414227927344905,
+    "rmse_log_population": 1.7435071583878876,
+    "r2_log_population": 0.7155741102112404,
+    "mae_population_approx": 40553533.74914752
+  },
+  "interpretation": "Lower MAE/RMSE is better; R2 closer to 1 indicates better fit. Metrics are on log population except mae_population_approx."
+}
